@@ -1,0 +1,12 @@
+tile.cBlockDispenser.name=Creative Dispenser
+tile.cBlockDispenserBlock.name=Creative Block Dispenser
+tile.cHopperBlock.name=Creative Hopper
+tile.cHibachiBlock.name=Creative Hibachi
+tile.cLoomBlock.name=Creative Loom
+tile.cMillstoneBlock.name=Creative Millstone
+tile.cSawBlock.name=Creative Saw
+tile.cBellowsBlock.name=Creative Bellows
+tile.cSpawnerBlock.name=Creative Monster Spawner
+tile.cInfernalEnchanterBlock.name=Creative Infernal Enchanter
+
+item.cSwordItem.name=Creative Sword

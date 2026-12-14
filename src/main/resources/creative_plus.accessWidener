@@ -1,0 +1,34 @@
+accessWidener v1 named
+accessible method btw/block/tileentity/dispenser/BlockDispenserTileEntity findNextValidSlotIndex (I)I
+accessible method btw/block/blocks/BlockDispenserBlock validateBlockDispenser (Lnet/minecraft/src/World;III)Z
+accessible method btw/block/blocks/BlockDispenserBlock isReceivingRedstonePower (Lnet/minecraft/src/World;III)Z
+accessible method btw/block/blocks/BlockDispenserBlock setRedstoneOn (Lnet/minecraft/src/World;IIIZ)V
+accessible method btw/block/blocks/BlockDispenserBlock dispenseBlockOrItem (Lnet/minecraft/src/World;III)Z
+accessible method btw/block/blocks/BlockDispenserBlock consumeEntityAtTargetLoc (Lnet/minecraft/src/World;IIIIII)Z
+accessible method btw/block/tileentity/HopperTileEntity resetXPEjectCount ()V
+accessible field btw/block/tileentity/HopperTileEntity hopperXPDropDelayCount I
+accessible method btw/block/tileentity/HopperTileEntity attemptToEjectXPIntoHopper (III)Z
+accessible method btw/block/tileentity/HopperTileEntity attemptToEjectXPIntoArcaneVessel (III)Z
+accessible field btw/block/tileentity/HopperTileEntity ejectCounter I
+accessible field btw/block/tileentity/HopperTileEntity containedXPCount I
+accessible field btw/block/tileentity/HopperTileEntity containedSoulCount I
+accessible field btw/block/tileentity/LoomTileEntity isProcessing Z
+accessible field btw/block/tileentity/LoomTileEntity processCounter I
+accessible field btw/block/tileentity/LoomTileEntity inventory Lnet/minecraft/src/ItemStack;
+accessible field btw/block/tileentity/MillstoneTileEntity validateContentsOnUpdate Z
+accessible field btw/block/tileentity/MillstoneTileEntity containsIngredientsToGrind Z
+accessible method btw/block/tileentity/MillstoneTileEntity checkForNauseateNearbyPlayers (Lbtw/block/blocks/MillstoneBlock;)V
+accessible method btw/block/tileentity/MillstoneTileEntity validateContentsForGrinding (Lbtw/block/blocks/MillstoneBlock;)V
+accessible method btw/block/blocks/HibachiBlock isGettingPowered (Lnet/minecraft/src/World;III)Z
+accessible method btw/block/blocks/HibachiBlock extinguish (Lnet/minecraft/src/World;III)V
+accessible method btw/block/blocks/HibachiBlock setLitFlag (Lnet/minecraft/src/World;III)V
+accessible method btw/block/blocks/HibachiBlock shouldIgniteAbove (Lnet/minecraft/src/World;III)Z
+accessible method btw/block/blocks/BellowsBlock blow (Lnet/minecraft/src/World;III)V
+accessible method btw/block/blocks/BellowsBlock blowLightItemsInFront (Lnet/minecraft/src/World;III)V
+accessible method btw/block/blocks/BellowsBlock emitBellowsParticles (Lnet/minecraft/src/World;IIIILjava/util/Random;)V
+accessible method btw/block/blocks/BellowsBlock liftCollidingEntities (Lnet/minecraft/src/World;III)V
+accessible field net/minecraft/src/ItemSword weaponDamage F
+accessible field net/minecraft/src/MobSpawnerBaseLogic field_98291_j Lnet/minecraft/src/Entity;
+
+
+

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.dravigen.creative_plus.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "EntityPlayerMPMx",
+    "InventoryUtilsMx",
+    "ItemMx",
+    "MobSpawnerBaseLogicMx",
+    "RenderBlocksMx",
+    "StokedFireBlockMx"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
