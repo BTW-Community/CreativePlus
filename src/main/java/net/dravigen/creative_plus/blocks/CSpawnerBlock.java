@@ -33,4 +33,9 @@ public class CSpawnerBlock extends BlockMobSpawner {
 	public int colorMultiplier(IBlockAccess par1IBlockAccess, int par2, int par3, int par4) {
 		return CreativePlusAdditions.COLOR_TINT;
 	}
+	
+	@Override
+	public int idPicked(World par1World, int par2, int par3, int par4) {
+		return this.blockID;
+	}
 }

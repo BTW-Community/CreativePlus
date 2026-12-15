@@ -30,4 +30,14 @@ public abstract class MobSpawnerBaseLogicMx {
 			cir.setReturnValue(false);
 		}
 	}
+	
+	@Inject(method = "canRun", at = @At("HEAD"), cancellable = true)
+	private void stopWhenPowered(CallbackInfoReturnable<Boolean> cir) {
+		if (this.getSpawnerWorld().getBlockId(this.getSpawnerX(), this.getSpawnerY(), this.getSpawnerZ()) ==
+				CreativePlusAdditions.cSpawnerBlock.blockID) {
+			if (getSpawnerWorld().isBlockGettingPowered(this.getSpawnerX(), this.getSpawnerY(), this.getSpawnerZ())) {
+				cir.setReturnValue(false);
+			}
+		}
+	}
 }
