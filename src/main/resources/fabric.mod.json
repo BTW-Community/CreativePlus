@@ -3,7 +3,7 @@
   "id": "${mod_id}",
   "version": "${version}+BTW-${btw_version}",
   "name": "${name}",
-  "description": "",
+  "description": "Add modified blocks and items to simplify creative testing",
   "authors": [
     "DraViGen"
   ],
